@@ -4,7 +4,7 @@ Tấm ốp alu ngoài trời hiện nay có nhiều thương hiệu sản xuất
 
 **Để quý khách hàng có cái nhìn thực tế hơn, chúng tôi sẽ giới thiệu sơ lược các thương hiệu này:** 
 
-**Thứ nhất, alu alcorest **: Alu alcorest là một thương hiệu Việt được sản xuất tại công ty Nhôm Việt Dũng, sản phẩm tấm ốp alu alcorest hiện nay rất được người tiêu dùng lựa chọn vì mức giá tầm trung, chất lượng cao, màu sắc cũng tương đối đa dạng. Các công trình quy mô vừa và nhỏ nên sử dụng tấm alcorest ngoài trời. >> Tham khảo bài viết **[Mua tấm alu alcorest ngoài trời giá rẻ](https://github.com/phuthanhdx/alu-alcorest-trong-nha/wiki/Mua-t%E1%BA%A5m-%E1%BB%91p-alu-alcorest-gi%C3%A1-r%E1%BA%BB-ch%C3%ADnh-h%C3%A3ng-t%E1%BA%A1i-TPHCM)** 
+**Thứ nhất, alu alcorest**: Alu alcorest là một thương hiệu Việt được sản xuất tại công ty Nhôm Việt Dũng, sản phẩm tấm ốp alu alcorest hiện nay rất được người tiêu dùng lựa chọn vì mức giá tầm trung, chất lượng cao, màu sắc cũng tương đối đa dạng. Các công trình quy mô vừa và nhỏ nên sử dụng tấm alcorest ngoài trời. >> Tham khảo bài viết **[Mua tấm alu alcorest ngoài trời giá rẻ](https://github.com/phuthanhdx/alu-alcorest-trong-nha/wiki/Mua-t%E1%BA%A5m-%E1%BB%91p-alu-alcorest-gi%C3%A1-r%E1%BA%BB-ch%C3%ADnh-h%C3%A3ng-t%E1%BA%A1i-TPHCM)** 
 
 **Thứ hai, alu alcotop**: đây là thương hiệu alu cao cấp đầu tiên tại thị trường Việt, alu alcotop là sản phẩm được sản xuất với những công nghệ từ Hàn Quốc, đạt tiêu chuẩn chất lượng cao từ châu Âu nhất là thị trường Mỹ, Canada, Anh Quốc..Alcotop là thương hiệu mang tầm quốc tế nên rất dễ hiểu, sản phẩm alcotop tại Việt Nam thường được sử dụng trong các công trình lớn, quy mô lớn hoặc theo nhu cầu của khách hàng.. 
 
